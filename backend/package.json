@@ -1,0 +1,26 @@
+{
+  "name": "sistema-turismo-backend",
+  "version": "1.0.0",
+  "description": "Back-end do sistema Viagens & Turismo: CRUDs de clientes, pacotes e reservas com relacionamento entre si.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "sqlite",
+    "crud",
+    "turismo"
+  ],
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sql.js": "^1.13.0"
+  }
+}
